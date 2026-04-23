@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Women Safety App</string>
+    <string name="location_notification_title">Safety Tracking Active</string>
+    <string name="location_notification_text">Your live location is being shared.</string>
+</resources>
